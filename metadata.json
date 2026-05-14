@@ -1,0 +1,8 @@
+{
+  "name": "Namma Homestay",
+  "description": "Authentic local stays and cultural experiences in South India.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}

@@ -1,0 +1,92 @@
+import { Stay, Experience } from './types';
+
+export const POPULAR_DESTINATIONS = [
+  { name: 'Coorg', price: 2200, image: 'https://images.unsplash.com/photo-1541038145920-af9930ca934f?auto=format&fit=crop&q=80&w=800' },
+  { name: 'Chikmagalur', price: 1800, image: 'https://images.unsplash.com/photo-1610991148667-0ad0951165a2?auto=format&fit=crop&q=80&w=800' },
+  { name: 'Ooty', price: 2000, image: 'https://images.unsplash.com/photo-1580662211428-7ac939023054?auto=format&fit=crop&q=80&w=800' },
+];
+
+export const STAYS: Stay[] = [
+  {
+    id: '1',
+    name: 'Coorg Coffee Home',
+    location: 'Coorg, Karnataka',
+    region: 'Coorg',
+    rating: 4.8,
+    reviews: 120,
+    pricePerNight: 2200,
+    image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&q=80&w=800',
+    category: 'Hill',
+    description: 'A cozy homestay nestled in the heart of a coffee plantation.',
+    amenities: ['Wifi', 'Breakfast', 'Campfire', 'Plantation Walk'],
+  },
+  {
+    id: '2',
+    name: "Nature's Nest",
+    location: 'Chikmagalur, Karnataka',
+    region: 'Chikmagalur',
+    rating: 4.7,
+    reviews: 98,
+    pricePerNight: 1800,
+    image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=800',
+    category: 'Eco',
+    description: 'Experience true serenity in our eco-friendly jungle cottage.',
+    amenities: ['Bird Watching', 'Organic Meals', 'Trekking', 'No Wifi'],
+  },
+  {
+    id: '3',
+    name: 'Tea Valley Homestay',
+    location: 'Ooty, Tamil Nadu',
+    region: 'Ooty',
+    rating: 4.6,
+    reviews: 85,
+    pricePerNight: 2000,
+    image: 'https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?auto=format&fit=crop&q=80&w=800',
+    category: 'Hill',
+    description: 'Overlooking the rolling tea gardens of Ooty, perfect for families.',
+    amenities: ['Mountain View', 'Kitchen', 'Hot Water', 'Garden'],
+  },
+  {
+    id: '4',
+    name: 'Coastal Calm',
+    location: 'Gokarna, Karnataka',
+    region: 'Gokarna',
+    rating: 4.9,
+    reviews: 156,
+    pricePerNight: 2500,
+    image: 'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=800',
+    category: 'Beach',
+    description: 'Wake up to the sound of waves in this traditional coastal home.',
+    amenities: ['Beach Access', 'Sea View', 'Seafood', 'Hammocks'],
+  },
+];
+
+export const EXPERIENCES: Experience[] = [
+  {
+    id: 'e1',
+    name: 'Coffee Tasting Tour',
+    location: 'Coorg',
+    image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=800',
+    price: 500,
+    duration: '2 hours',
+    rating: 4.9,
+  },
+  {
+    id: 'e2',
+    name: 'Traditional Pottery Workshop',
+    location: 'Chikmagalur',
+    image: 'https://images.unsplash.com/photo-1565193998772-263d8ff4af67?auto=format&fit=crop&q=80&w=800',
+    price: 800,
+    duration: '3 hours',
+    rating: 4.8,
+  },
+  {
+    id: 'e3',
+    name: 'Night Jungle Walk',
+    location: 'Wayanad',
+    image: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&q=80&w=800',
+    price: 1200,
+    duration: '1.5 hours',
+    rating: 4.7,
+  },
+];
